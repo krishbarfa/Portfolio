@@ -1,0 +1,152 @@
+@media screen and (max-width: 1100px) {
+  #desktop-nav {
+    display: none;
+  }
+
+  #hamburger-nav {
+    display: flex;
+  }
+
+  section {
+    width: min(920px, calc(100% - 32px));
+    padding: 5rem 0;
+  }
+
+  #profile,
+  .section-container,
+  .experience-details-container > .about-containers,
+  #projects .about-containers {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-gallery {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+
+  #profile {
+    gap: 2rem;
+    min-height: auto;
+    text-align: center;
+  }
+
+  #profile::before {
+    top: 2.5rem;
+  }
+
+  .section__text {
+    text-align: center;
+  }
+
+  .section__text__p1 {
+    justify-content: center;
+  }
+
+  .btn-container,
+  #socials-container,
+  .hero-meta {
+    justify-content: center;
+  }
+
+  .social-note {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .section__pic-container {
+    max-width: 360px;
+  }
+}
+
+@media screen and (max-width: 720px) {
+  nav {
+    width: min(100% - 24px, 680px);
+    height: 72px;
+  }
+
+  .logo {
+    font-size: 1.55rem;
+  }
+
+  section {
+    width: min(100% - 24px, 680px);
+    padding: 4rem 0;
+  }
+
+  #profile {
+    padding-top: 2.5rem;
+  }
+
+  .title {
+    font-size: 3.1rem;
+  }
+
+  .hero-title {
+    font-size: clamp(3.9rem, 18vw, 6.4rem);
+  }
+
+  .hero-role {
+    font-size: 1rem;
+  }
+
+  .section__text__p2 {
+    font-size: 1.05rem;
+  }
+
+  .section__pic-container {
+    max-width: 290px;
+  }
+
+  .about-containers,
+  .article-container {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-gallery {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+
+  .details-container {
+    padding: 1rem;
+  }
+
+  .contact-info-upper-container {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .contact-info-container {
+    justify-content: center;
+    padding: 0.75rem;
+  }
+
+  footer {
+    width: min(100% - 24px, 680px);
+  }
+
+  footer .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width: 420px) {
+  .title {
+    font-size: 2.55rem;
+  }
+
+  .hero-title {
+    font-size: 3.35rem;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .btn-container {
+    width: 100%;
+  }
+
+  .contact-info-container p {
+    font-size: 0.9rem;
+  }
+}
